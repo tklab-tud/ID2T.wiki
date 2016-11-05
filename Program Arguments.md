@@ -15,7 +15,7 @@ usage: `CLI.py [-h] -i FILEPATH [-c FILEPATH] [-e] [-a ATTACKNAME [ATTACKNAME ..
 	injects a new attack into the given dataset. After the ATTACKNAME a list of parameters can follow, e.g., ``-a PortscanAttack ip.src=10.2.2.4 mac.src=FD:72:69:16:79:13``. Multiple attacks can be provided by using the parameter ``-a`` multiple times.
 						
 * `-r, --recalculate`  
-	forces to recalculate the statistics even if there is an already existing statistics database generated at an earlier program run.
+	forces to recalculate the statistics even if there is an already existing statistics database generated at an earlier program run. This is helpful during development, e.g., if the statistics calculation changed or the database was manually modified.
 
 * `-s, --statistics`  
 	print general file statistics to stdout.
