@@ -22,7 +22,9 @@ usage: `CLI.py [-h] -i FILEPATH [-c FILEPATH] [-e] [-a ATTACKNAME [ATTACKNAME ..
   
 * `-q [QUERY], --query [QUERY]`  
 	executes the provided QUERY to retrieve values from the statistics database. If no query is provided, the application enters into an interactive query mode allowing the user to provide multiple queries in a REPL-like manner.
-
+	
+* `-p format=pdf, --plot format=pdf`  
+	plots the dataset statistics prior attack injection. Saves the resulting file as pdf if `format=pdf` is given, otherwise the plot is saved as png file.
   
 **required arguments**:
 * `-i FILEPATH, --input FILEPATH`  
