@@ -26,11 +26,11 @@ usage: `CLI.py [-h] -i FILEPATH [-c FILEPATH] [-e] [-a ATTACKNAME [ATTACKNAME ..
 * `-p format=pdf, --plot format=pdf`  
 	plots the dataset statistics prior attack injection. Saves the resulting file as pdf if `format=pdf` is given, otherwise the plot is saved as png file.
 
-* `-S RANDOMSEED [RANDOMSEED ...], --randomSeed RANDOMSEED [RANDOMSEED ...]`
-    sets random seed for testing or benchmarking
+* `-S RANDOMSEED [RANDOMSEED ...], --randomSeed RANDOMSEED [RANDOMSEED ...]`  
+	sets random seed for testing or benchmarking
 
-* `-T, --time`
-    measures packet generation time
+* `-T, --time`  
+	measures packet generation time
 
   
 **required arguments**:
