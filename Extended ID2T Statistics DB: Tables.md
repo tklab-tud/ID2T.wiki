@@ -84,6 +84,7 @@ This table provides information about the used TCP/UDP ports.
 | portDirection | If data was received on this port "in", if data was sent from this port "out" |
 | portNumber    | Port number                                                                   |
 | portCount     | Number of packets using this port                                             |
+| byteCount     | Number of bytes sent using this port                                          |
 
 #### Table: ip_protocols  
 This table contains statistics about the protocol usage.
@@ -93,6 +94,7 @@ This table contains statistics about the protocol usage.
 | ipAddress     | IP Address of the host                    |
 | protocolName  | Name of the protocol, e.g. TCP, UDP, IPv4 |
 | protocolCount | Number of packets using this protocol     |
+| byteCount     | Number of bytes sent using this protocol  |
 
 #### Table: ip_ttl  
 This table contains TTL statistics.
