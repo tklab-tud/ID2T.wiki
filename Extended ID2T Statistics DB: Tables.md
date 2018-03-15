@@ -84,7 +84,7 @@ This table provides information about the used TCP/UDP ports.
 | portDirection | If data was received on this port "in", if data was sent from this port "out" |
 | portNumber    | Port number                                                                   |
 | portCount     | Number of packets using this port                                             |
-| byteCount     | Number of bytes sent using this port                                          |
+| byteCount     | Number of bytes transmitted using this port                                   |
 
 #### Table: ip_protocols  
 This table contains statistics about the protocol usage.
