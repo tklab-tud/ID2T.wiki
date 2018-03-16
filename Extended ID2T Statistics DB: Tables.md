@@ -85,6 +85,8 @@ This table provides information about the used TCP/UDP ports.
 | portNumber    | Port number                                                                   |
 | portCount     | Number of packets using this port                                             |
 | byteCount     | Number of bytes transmitted using this port                                   |
+| portProtocol  | Name of the protocol, e.g. TCP, UDP                                           |
+| portService   | Name of the service using this port                                           |
 
 #### Table: ip_protocols  
 This table contains statistics about the protocol usage.
