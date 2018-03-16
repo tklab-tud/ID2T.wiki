@@ -133,3 +133,14 @@ This table contains statistics about the used ToS values.
 | ipAddress  | IP Address of the host                             |
 | tosValue   | Type of Service used by the host                   |
 | tosCount   | Number of packets using this ToS value             |
+
+#### Table: unrecognized_pdus  
+This table contains statistics about unrecognized PDUs.
+
+| Field Name              | Description                                                 |
+|-------------------------|-------------------------------------------------------------|
+| srcMac                  | MAC Address of the host                                     |
+| dstMac                  | MAC Address of the target                                   |
+| etherType               | The Ethertype number in decimal                             |
+| pktCount                | Number of occurrences of the packet                         |
+| timestampLastOccurrence | Timestamp of the last occurrence of the packet              |
