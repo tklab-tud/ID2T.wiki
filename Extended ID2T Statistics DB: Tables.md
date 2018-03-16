@@ -143,4 +143,4 @@ This table contains statistics about unrecognized PDUs.
 | dstMac                  | MAC Address of the target                                   |
 | etherType               | The Ethertype number in decimal                             |
 | pktCount                | Number of occurrences of the packet                         |
-| timestampLastOccurrence | Timestamp of the last occurrence of the packet              |
+| timestampLastOccurrence | Timestamp of the last occurrence of the packet, formatted as YYYY-MM-DD HH:MM:SS.MILLISECONDS |
