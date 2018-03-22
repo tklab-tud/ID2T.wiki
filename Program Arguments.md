@@ -26,7 +26,7 @@ usage: `CLI.py [-h] -i FILEPATH [-c FILEPATH] [-e] [-a ATTACKNAME [ATTACKNAME ..
 * `-p format=pdf, --plot format=pdf`  
 	plots the dataset statistics prior attack injection. Saves the resulting file as pdf if `format=pdf` is given, otherwise the plot is saved as png file.
 
-* `-S RNGSEED [RNGSEED ...], --rndSEED RNGSEED [RNGSEED ...]`  
+* `-S RNGSEED [RNGSEED ...], --rndSeed RNGSEED [RNGSEED ...]`  
 	sets rng seed for testing or benchmarking
 
 * `-T, --time`  
