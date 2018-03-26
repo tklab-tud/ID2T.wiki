@@ -2,7 +2,7 @@
 
 
 ##### General Application
-* [Program Arguments](/wiki/Program-Arguments)
+* [Program Arguments](/wiki/Program+Arguments)
 
 
 ##### Attacks 
@@ -11,6 +11,6 @@
 
 
 ##### Statistics Database
-* [DB Tables and Fields](/wiki/Statistics-DB%3A-Tables)
+* [DB Tables and Fields](/wiki/Statistics-DB%3A+Tables)
 
 
