@@ -11,6 +11,7 @@
 
 
 ##### Statistics Database
+* [ID2Tv1.0 Statistics DB:Tables](/wiki/ID2Tv1.0+Statistics+DB%3A+Tables)
 * [DB Tables and Fields](/wiki/Statistics-DB%3A+Tables)
 
 
