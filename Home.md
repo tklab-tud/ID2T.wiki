@@ -8,6 +8,7 @@
 ##### Attacks 
 * [DDoS Attack](/wiki/Attack%3A+DDoS)
 * [EternalBlue Exploit](/wiki/Attack%3A+EternalBlue)
+* [FTPWinaXe Exploit](/wiki/Attack%3A+FTPWinaXe)
 * [Portscan Attack](/wiki/Attack%3A+Portscan)
 
 
