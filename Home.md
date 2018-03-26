@@ -12,6 +12,7 @@
 * [JoomlaRegPrivesc Exploit](/wiki/Attack%3A+JoomlaRegPrivesc)
 * [MS17Scan Attack](/wiki/Attack%3A+MS17Scan)
 * [Portscan Attack](/wiki/Attack%3A+Portscan)
+* [SMBLoris Attack](/wiki/Attack%3A+SMBLoris)
 
 
 ##### Statistics Database
