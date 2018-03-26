@@ -15,6 +15,7 @@
 * [SMBLoris Attack](/wiki/Attack%3A+SMBLoris)
 * [SMBScan Attack](/wiki/Attack%3A+SMBScan)
 * [SQLi Attack](/wiki/Attack%3A+SQLi)
+* [Sality Botnet](/wiki/Attack%3A+Sality+Botnet)
 
 
 ##### Statistics Database
