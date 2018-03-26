@@ -9,6 +9,7 @@
 * [DDoS Attack](/wiki/Attack%3A+DDoS)
 * [EternalBlue Exploit](/wiki/Attack%3A+EternalBlue)
 * [FTPWinaXe Exploit](/wiki/Attack%3A+FTPWinaXe)
+* [JoomlaRegPrivesc Exploit](/wiki/Attack%3A+JoomlaRegPrivesc)
 * [Portscan Attack](/wiki/Attack%3A+Portscan)
 
 
