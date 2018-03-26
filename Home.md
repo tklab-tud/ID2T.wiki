@@ -13,6 +13,8 @@
 * [MS17Scan Attack](/wiki/Attack%3A+MS17Scan)
 * [Portscan Attack](/wiki/Attack%3A+Portscan)
 * [SMBLoris Attack](/wiki/Attack%3A+SMBLoris)
+* [SMBScan Attack](/wiki/Attack%3A+SMBScan)
+* [SQLi Attack](/wiki/Attack%3A+SQLi)
 
 
 ##### Statistics Database
