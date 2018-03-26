@@ -9,6 +9,6 @@ The _SQLiAttack_ currently supports the following attack parameters:
 | mac.src             | MAC address of the attacker                                                    |
 | mac.dst             | MAC address of the victim                                                      |
 | packets.per-second  | Number of packets sent per second by the attacker                              |
-| port.dst            | Ports to be scanned                                                            |
+| port.dst            | Ports to be attacked                                                           |
 | target.host         |                                                                                |
 
