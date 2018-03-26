@@ -3,7 +3,7 @@ The _FTPWinaXeExploit_ currently supports the following attack parameters:
 | Field name          | Description                                                                    |
 |---------------------|--------------------------------------------------------------------------------|
 | custom.payload      | Payload string to be delivered by the attack                                   |
-| custom.payload.file | Path of payload to be delivered by the attack                                  |
+| custom.payload.file | Path to payload to be delivered by the attack                                  |
 | inject.at-timestamp | Starts injecting the attack at the given unix timestamp                        |
 | inject.after-pkt    | Starts injecting the attack after the given packet number                      |
 | ip.src              | IP address of the attacker                                                     |
