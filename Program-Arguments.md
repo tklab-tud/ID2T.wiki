@@ -1,9 +1,23 @@
-usage: `CLI.py [-h] -i FILEPATH [-c FILEPATH] [-e] [-a ATTACKNAME [ATTACKNAME ...]] [-r] [-s] [-q [QUERY]]`
+# currently under maintenance
 
-**optional arguments**:
+usage:
 
+`./id2t -h`  
+`./id2t -l`  
+`./id2t -i FILEPATH [-c FILEPATH] [-d] [-e] [-ie] [-li] [-o FILEPATH] [-p [PLOT]] [-q [QUERY]] [-r] [-rd] [-rn] [-ry] [-s] [-S RNGSEED] [--skip] [-si [SECONDS]] [-t] [-T] [-V] [-a ATTACKNAME [ATTACKPARAMETER...]]`
+
+**required arguments**:
 * `-h, --help`  
 	show the available arguments with a short description and exits.
+
+* `-i FILEPATH, --input FILEPATH`  
+  takes the path to the input PCAP dataset and collects statistics from it. Stores the statistics for each dataset in a statistics database located at ~/home/ID2T_data/db/.
+
+* `-l, --list-attacks`  
+  lists available attacks and their parameters
+
+  
+**optional arguments**:
 
 * `-c FILEPATH, --config FILEPATH`  
 	takes the path to the configuration file containing the program arguments. This can be used to provide a predefined configuration instead of supplying the arguments directly in the command line. As an example, see the file [config_example](/src/master/code/config_example) in the repository.
@@ -31,8 +45,3 @@ usage: `CLI.py [-h] -i FILEPATH [-c FILEPATH] [-e] [-a ATTACKNAME [ATTACKNAME ..
 
 * `-T, --time`  
 	measures packet generation time
-
-  
-**required arguments**:
-* `-i FILEPATH, --input FILEPATH`  
-  takes the path to the input PCAP dataset and collects statistics from it. Stores the statistics for each dataset in a statistics database located at ~/home/ID2T_data/db/.
