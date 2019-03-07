@@ -6,7 +6,7 @@
 
 
 ##### Attacks 
-* [DDoS Attack](/wiki/AttackDDoS)
+* [DDoS Attack](/wiki/Attack:\ DDoS)
 * [EternalBlue Exploit](/wiki/Attack:-EternalBlue)
 * [FTPWinaXe Exploit](/wiki/Attack:-FTPWinaXe)
 * [JoomlaRegPrivesc Exploit](/wiki/Attack:-JoomlaRegPrivesc)
