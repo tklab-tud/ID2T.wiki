@@ -2,24 +2,24 @@
 
 
 ##### General Application
-* [Program Arguments](/wiki/Program-Arguments)
+* [Program Arguments](./Program-Arguments)
 
 
 ##### Attacks 
 * [DDoS Attack](./Attack:-DDoS)
-* [EternalBlue Exploit](/wiki/Attack:-EternalBlue)
-* [FTPWinaXe Exploit](/wiki/Attack:-FTPWinaXe)
-* [JoomlaRegPrivesc Exploit](/wiki/Attack:-JoomlaRegPrivesc)
-* [MS17Scan Attack](/wiki/Attack:-MS17Scan)
-* [Portscan Attack](/wiki/Attack:-Portscan)
-* [SMBLoris Attack](/wiki/Attack:-SMBLoris)
-* [SMBScan Attack](/wiki/Attack:-SMBScan)
-* [SQLi Attack](/wiki/Attack:-SQLi)
-* [Sality Botnet](/wiki/Attack:-Sality+Botnet)
+* [EternalBlue Exploit](./Attack:-EternalBlue)
+* [FTPWinaXe Exploit](./Attack:-FTPWinaXe)
+* [JoomlaRegPrivesc Exploit](./Attack:-JoomlaRegPrivesc)
+* [MS17Scan Attack](./Attack:-MS17Scan)
+* [Portscan Attack](./Attack:-Portscan)
+* [SMBLoris Attack](./Attack:-SMBLoris)
+* [SMBScan Attack](./Attack:-SMBScan)
+* [SQLi Attack](./Attack:-SQLi)
+* [Sality Botnet](./Attack:-Sality+Botnet)
 
 
 ##### Statistics Database
-* [ID2Tv1.0 Statistics DB: Tables](/wiki/ID2Tv1.0-Statistics-DB:-Tables)
-* [Extended ID2T Statistics DB: Tables](/wiki/Extended-ID2T-Statistics-DB:-Tables)
+* [ID2Tv1.0 Statistics DB: Tables](./ID2Tv1.0-Statistics-DB:-Tables)
+* [Extended ID2T Statistics DB: Tables](./Extended-ID2T-Statistics-DB:-Tables)
 
 
