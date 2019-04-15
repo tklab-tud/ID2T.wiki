@@ -2,12 +2,13 @@ The _EternalBlueExploit_ currently supports the following attack parameters:
 
 | Field name          | Description                                                                    |
 |---------------------|--------------------------------------------------------------------------------|
-| inject.at-timestamp | Starts injecting the attack at the given unix timestamp                        |
 | inject.after-pkt    | Starts injecting the attack after the given packet number                      |
-| ip.src              | IP address of the attacker                                                     |
+| inject.at-timestamp | Starts injecting the attack at the given unix timestamp                        |
 | ip.dst              | IP address of the victim                                                       |
-| mac.src             | MAC address of the attacker                                                    |
+| ip.src              | IP address of the attacker                                                     |
 | mac.dst             | MAC address of the victim                                                      |
-| port.src            | Ports used by the attacker                                                     |
-| port.dst            | Ports to be attacked                                                           |
+| mac.src             | MAC address of the attacker                                                    |
 | packets.per-second  | Number of packets sent per second by the attacker                              |
+| port.dst            | Ports to be attacked                                                           |
+| port.src            | Ports used by the attacker                                                     |
+
