@@ -10,5 +10,5 @@ The _JoomlaRegPrivescExploit_ currently supports the following attack parameters
 | mac.src             | MAC address of the attacker                                                    |
 | packets.per-second  | Number of packets sent per second by the attacker                              |
 | port.dst            | Port to be attacked                                                            |
-| target.host         |                                                                                |
+| target.host         | URL of the target                                                              |
 
