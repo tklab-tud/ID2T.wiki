@@ -16,5 +16,5 @@ The _SMBScanAttack_ currently supports the following attack parameters:
 | port.src.shuffle    | Randomizes the source ports if port.src is a list of ports                     |
 | protocol.version    | Protocol (SMB) version of attacker.                                            |
 | src.platform        | OS of attcking system.                                                         |
-| target.count        |                                                                                |
+| target.count        | Number of targets to attack; adds random targets if needed                     |
 
