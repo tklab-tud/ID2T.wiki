@@ -10,6 +10,8 @@
 * [EternalBlue Exploit](./Attack:-EternalBlue)
 * [FTPWinaXe Exploit](./Attack:-FTPWinaXe)
 * [JoomlaRegPrivesc Exploit](./Attack:-JoomlaRegPrivesc)
+* [MembersMgmtComm Attack](./Attack:-MembersMgmtComm)
+* [MemcrashedSpoofer Attack](./Attack:-MemcrashedSpoofer)
 * [MS17Scan Attack](./Attack:-MS17Scan)
 * [Portscan Attack](./Attack:-Portscan)
 * [SMBLoris Attack](./Attack:-SMBLoris)
