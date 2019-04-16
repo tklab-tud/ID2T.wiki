@@ -9,13 +9,13 @@ The _MembersMgmtCommAttack_ currently supports the following attack parameters:
 | hidden_mark                   | bool      | Signs the attack packets with a hidden mark `ip.opt.sec_prot_auth_nsa == 1`   |                       |
 | inject.after-pkt              | int       | Starts injecting the attack after the given packet number                     |                       |
 | inject.at-timestamp           | float     | Starts injecting the attack at the given unix timestamp                       |                       |
-| inject.ip                     |           |                                                                               |                       |
+| inject.ip                     | str       | IP address of the attacker                                                    |                       |
 | interval.selection.end        | int       | Line index for XABC-file used as the interval end                             | strategy: `custom`    |
 | interval.selection.start      | int       | Line index for XABC-file used as the interval start                           | strategy: `custom`    |
 | interval.selection.strategy   | str       | Selection strategy: `random`, `optimal` and `custom`; [further details](./BotnetTraffic/Choosing-an-Interval-from-the-Abstract-Communication-Input-File) | |
-| ip.reuse.external             | float     |                                                                               |                       |
-| ip.reuse.local                | float     |                                                                               |                       |
-| ip.reuse.total                | float     |                                                                               |                       |
+| ip.reuse.external             | float     | Percentage of public IPs from the input .pcap that should be reused.          |                       |
+| ip.reuse.local                | float     | Percentage of local IPs from the input .pcap that should be reused.           |                       |
+| ip.reuse.total                | float     | Percentage of IPs from the input .pcap that should be reused.                 |                       |
 | multiport                     | bool      | Strategy of port selection for dst ports of packets: [True](./BotnetTraffic/Ephemeral-Ports-assigment.md) or [False](./BotnetTraffic/Generate-Random-Ports) | |
 | nat.present                   | bool      | If network-local bots are behind a Network Address Translation (NAT) system   |                       |
 | packet.padding                | int       | Padding added to the packets (max. 100)                                       |                       |
