@@ -7,18 +7,18 @@
 
 
 #### Attacks
-* [DDoS Attack](./Attack:-DDoS)
-* [EternalBlue Exploit](./Attack:-EternalBlue)
-* [FTPWinaXe Exploit](./Attack:-FTPWinaXe)
-* [JoomlaRegPrivesc Exploit](./Attack:-JoomlaRegPrivesc)
-* [MembersMgmtComm Attack](./Attack:-MembersMgmtComm)
-* [MemcrashedSpoofer Attack](./Attack:-MemcrashedSpoofer)
-* [MS17Scan Attack](./Attack:-MS17Scan)
-* [Portscan Attack](./Attack:-Portscan)
-* [SMBLoris Attack](./Attack:-SMBLoris)
-* [SMBScan Attack](./Attack:-SMBScan)
-* [SQLi Attack](./Attack:-SQLi)
-* [Sality Botnet](./Attack:-Sality-Botnet)
+* [DDoS Attack](./DDoS)
+* [EternalBlue Exploit](./EternalBlue)
+* [FTPWinaXe Exploit](./FTPWinaXe)
+* [JoomlaRegPrivesc Exploit](./JoomlaRegPrivesc)
+* [MembersMgmtComm Attack](./MembersMgmtComm)
+* [MemcrashedSpoofer Attack](./MemcrashedSpoofer)
+* [MS17Scan Attack](./MS17Scan)
+* [Portscan Attack](./Portscan)
+* [SMBLoris Attack](./SMBLoris)
+* [SMBScan Attack](./SMBScan)
+* [SQLi Attack](./SQLi)
+* [Sality Botnet](./Sality_Botnet)
 
 
 #### Statistics Database
