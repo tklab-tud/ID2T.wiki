@@ -37,7 +37,7 @@
  * [Test for Deterministic Output](./Test-for-deterministic-output)
 
 ##### Source Code Guide
- * ***C-- Modules***
+ * ***C++ Modules***
      * [botnet_comm_processor](./botnet_comm_processor)
 
 ##### Implicit Features
