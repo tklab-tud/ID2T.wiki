@@ -1,14 +1,12 @@
-The _SQLiAttack_ currently supports the following attack parameters:
+In addition to the parameters from [BaseAttack](./BaseAttack) the _SQLiAttack_ currently supports the following attack parameters:
 
-| Field name          | Description                                                                    |
-|---------------------|--------------------------------------------------------------------------------|
-| inject.after-pkt    | Starts injecting the attack after the given packet number                      |
-| inject.at-timestamp | Starts injecting the attack at the given unix timestamp                        |
-| ip.dst              | IP address of the victim                                                       |
-| ip.src              | IP address of the attacker                                                     |
-| mac.dst             | MAC address of the victim                                                      |
-| mac.src             | MAC address of the attacker                                                    |
-| packets.per-second  | Number of packets sent per second by the attacker                              |
-| port.dst            | Ports to be attacked                                                           |
-| target.host         | URL of the target                                                              |
+| Field name          | Type                    | Description                                                                    |
+|---------------------|-------------------------|--------------------------------------------------------------------------------|
+| ip.dst              | IPAddress               | IP address of the victim                                                       |
+| ip.src              | IPAddress               | IP address of the attacker                                                     |
+| mac.dst             | MACAddress              | MAC address of the victim                                                      |
+| mac.src             | MACAddress              | MAC address of the attacker                                                    |
+| packets.per-second  | Float                   | Number of packets sent per second by the attacker                              |
+| port.dst            | Port                    | Ports to be attacked                                                           |
+| target.host         | URI                     | URL of the target                                                              |
 

@@ -1,4 +1,4 @@
-The _MembersMgmtCommAttack_ currently supports the following attack parameters:
+In addition to the parameters from [BaseAttack](./BaseAttack) the _MembersMgmtCommAttack_ currently supports the following attack parameters:
 
 | Field name                    | Type                    | Description                                                                   | Prerequisite          |
 |-------------------------------|-------------------------|-------------------------------------------------------------------------------|-----------------------|

@@ -1,9 +1,8 @@
-The _SalityBotnet_ currently supports the following attack parameters:
+In addition to the parameters from [BaseAttack](./BaseAttack) the _SalityBotnet_ currently supports the following attack parameters:
 
-| Field name          | Description                                                                    |
-|---------------------|--------------------------------------------------------------------------------|
-| inject.after-pkt    | Starts injecting the attack after the given packet number                      |
-| inject.at-timestamp | Starts injecting the attack at the given unix timestamp                        |
-| ip.src              | IP address of the attacker                                                     |
-| mac.src             | MAC address of the attacker                                                    |
-| packets.per-second  | Number of packets sent per second by the attacker                              |
+| Field name          | Type                    | Description                                                                    |
+|---------------------|-------------------------|--------------------------------------------------------------------------------|
+| ip.src              | IPAddress               | IP address of the attacker                                                     |
+| mac.src             | MACAddress              | MAC address of the attacker                                                    |
+| packets.per-second  | Float                   | Number of packets sent per second by the attacker                              |
+
