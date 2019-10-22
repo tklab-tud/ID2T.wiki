@@ -1,6 +1,6 @@
 No parameter is mandatory. If no parameters are specified, default ones are chosen. The default value for every attack parameter is listed below.
 
-[TL:DR](./MembersMgmtComm).
+[TL:DR](./P2PBotnet).
 
 **Parameters**
 * `attack.duration` <br>
